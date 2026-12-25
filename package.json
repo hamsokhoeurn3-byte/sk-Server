@@ -1,0 +1,33 @@
+{
+  "name": "sk-server",
+  "version": "2.0.0",
+  "private": true,
+  "description": "sk-Server local development control panel",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "concurrently -k \"vite\" \"wait-on http://127.0.0.1:5173 && node electron/launch.cjs --dev\"",
+    "build": "vite build",
+    "start": "node electron/launch.cjs",
+    "dist": "npm run build && electron-builder"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8",
+    "vite": "^6.0.5",
+    "wait-on": "^8.0.1"
+  },
+  "build": {
+    "appId": "com.sk.server",
+    "productName": "sk-Server",
+    "directories": { "output": "release" },
+    "files": ["dist/**/*", "electron/**/*", "config/**/*", "package.json"],
+    "win": { "target": "nsis" }
+  }
+}

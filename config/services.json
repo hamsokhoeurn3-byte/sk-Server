@@ -1,0 +1,26 @@
+{
+  "_instructions": "Configure only after installing each runtime. Use absolute executable paths. This starter intentionally ships with no assumed paths.",
+  "apache": {
+    "executable": "C:\\wamp64\\bin\\apache\\apache2.4.65\\bin\\httpd.exe",
+    "args": [],
+    "cwd": "C:\\wamp64\\bin\\apache\\apache2.4.65",
+    "version": "2.4.65",
+    "port": 80
+  },
+  "php": {
+    "executable": "C:\\wamp64\\bin\\php\\php8.3.28\\php-cgi.exe",
+    "args": ["-b", "127.0.0.1:9000"],
+    "cwd": "C:\\wamp64\\bin\\php\\php8.3.28",
+    "version": "8.3.28",
+    "port": 9000
+  },
+  "mysql": {
+    "executable": "C:\\wamp64\\bin\\mysql\\mysql8.4.7\\bin\\mysqld.exe",
+    "args": ["--defaults-file=C:\\wamp64\\bin\\mysql\\mysql8.4.7\\my.ini", "--console"],
+    "cwd": "C:\\wamp64\\bin\\mysql\\mysql8.4.7",
+    "version": "8.4.7",
+    "port": 3306
+  },
+  "mongodb": { "executable": "", "args": [], "cwd": "", "version": "", "port": 27017 },
+  "postgresql": { "executable": "", "args": [], "cwd": "", "version": "", "port": 5432 }
+}
